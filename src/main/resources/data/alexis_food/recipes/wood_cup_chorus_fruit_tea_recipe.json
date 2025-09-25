@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "alexis_food:wood_cup"
+    },
+    {
+      "item": "alexis_food:chorus_fruit_infusion"
+    },
+    {
+      "item": "minecraft:potion"
+    }
+  ],
+  "result": {
+    "item": "alexis_food:oak_planks_cup_chorus_fruit_tea",
+    "count": 1
+  }
+}

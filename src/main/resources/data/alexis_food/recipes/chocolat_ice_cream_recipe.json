@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "ice_cream",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "forge:bowl"
+    },
+    {
+      "item": "alexis_food:chocolate_bar"
+    },
+    {
+      "item": "alexis_food:chocolate_bar"
+    },
+    {
+      "item": "minecraft:snowball"
+    },
+    {
+      "item": "minecraft:snowball"
+    },
+    {
+      "item": "alexis_food:glass_bottle_milk"
+    }
+  ],
+  "result": {
+    "item": "alexis_food:chocolat_ice_cream",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "cup_tea_infusion",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "alexis_food:wood_cup"
+    },
+    {
+      "item": "alexis_food:sea_tea_infusion"
+    }
+  ],
+  "result": {
+    "item": "alexis_food:oak_planks_cup_sea_tea_infusion",
+    "count": 1
+  }
+}

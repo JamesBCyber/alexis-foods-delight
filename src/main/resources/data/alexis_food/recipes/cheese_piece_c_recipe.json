@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "alexis_food:cheese"
+    },
+    {
+      "tag": "alexis_food:knife"
+    },
+    {
+      "item": "alexis_food:oak_planks_cutting_board"
+    }
+  ],
+  "result": {
+    "item": "alexis_food:cheese_piece",
+    "count": 4
+  }
+}

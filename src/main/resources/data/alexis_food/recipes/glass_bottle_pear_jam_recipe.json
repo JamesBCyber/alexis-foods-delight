@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "jam",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "alexis_food:pear"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "minecraft:glass_bottle"
+    },
+    {
+      "item": "alexis_food:pear"
+    },
+    {
+      "tag": "alexis_food:sqkn"
+    }
+  ],
+  "result": {
+    "item": "alexis_food:glass_bottle_pear_jam",
+    "count": 1
+  }
+}

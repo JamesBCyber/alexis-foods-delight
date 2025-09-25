@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "alexis_food:bowl_potatoes"
+    },
+    {
+      "item": "minecraft:dandelion"
+    },
+    {
+      "item": "alexis_food:glass_bottle_milk"
+    },
+    {
+      "tag": "alexis_food:knife"
+    }
+  ],
+  "result": {
+    "item": "alexis_food:bowl_smashed_potatoes",
+    "count": 1
+  }
+}

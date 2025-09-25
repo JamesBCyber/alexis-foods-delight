@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "half_bread",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:bread"
+    },
+    {
+      "tag": "alexis_food:knife"
+    }
+  ],
+  "result": {
+    "item": "alexis_food:half_bread",
+    "count": 1
+  }
+}

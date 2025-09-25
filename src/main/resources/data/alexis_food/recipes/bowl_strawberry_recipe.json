@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "forge:bowl"
+    },
+    {
+      "item": "alexis_food:strawberry"
+    },
+    {
+      "item": "alexis_food:strawberry"
+    },
+    {
+      "item": "alexis_food:strawberry"
+    }
+  ],
+  "result": {
+    "item": "alexis_food:bowl_strawberry",
+    "count": 1
+  }
+}

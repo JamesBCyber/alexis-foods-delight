@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "forge:bowl"
+    },
+    {
+      "item": "alexis_food:cheese_piece"
+    },
+    {
+      "item": "alexis_food:cheese_piece"
+    },
+    {
+      "item": "alexis_food:cheese_piece"
+    }
+  ],
+  "result": {
+    "item": "alexis_food:bowl_cheese_pieces",
+    "count": 1
+  }
+}

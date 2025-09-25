@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "alexis_food:bowl_cut_potato"
+    },
+    {
+      "item": "alexis_food:oil_bottle"
+    }
+  ],
+  "result": {
+    "item": "alexis_food:bowl_oil_cut_potato",
+    "count": 1
+  }
+}

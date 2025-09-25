@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a"
+  ],
+  "key": {
+    "a": {
+      "item": "alexis_food:salt_block"
+    }
+  },
+  "result": {
+    "item": "alexis_food:salt",
+    "count": 9
+  }
+}

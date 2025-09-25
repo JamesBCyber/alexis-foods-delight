@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "forge:bowl"
+    },
+    {
+      "item": "minecraft:chicken"
+    },
+    {
+      "item": "alexis_food:oak_planks_cutting_board"
+    },
+    {
+      "tag": "alexis_food:sqkn"
+    }
+  ],
+  "result": {
+    "item": "alexis_food:bowl_cut_chicken",
+    "count": 1
+  }
+}

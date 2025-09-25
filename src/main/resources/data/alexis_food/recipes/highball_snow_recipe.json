@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "glass_contnet",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "alexis_food:glass_cup_13d"
+    },
+    {
+      "item": "minecraft:snowball"
+    },
+    {
+      "item": "minecraft:snowball"
+    },
+    {
+      "item": "minecraft:snowball"
+    }
+  ],
+  "result": {
+    "item": "alexis_food:glass_cup_1_snow",
+    "count": 1
+  }
+}

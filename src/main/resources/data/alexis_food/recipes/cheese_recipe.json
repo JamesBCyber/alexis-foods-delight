@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "cheese",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:milk_bucket"
+    },
+    {
+      "item": "alexis_food:salt"
+    },
+    {
+      "item": "alexis_food:lemon"
+    },
+    {
+      "item": "alexis_food:salt"
+    },
+    {
+      "item": "alexis_food:iron_cheese_mold"
+    }
+  ],
+  "result": {
+    "item": "alexis_food:cheese",
+    "count": 1
+  }
+}

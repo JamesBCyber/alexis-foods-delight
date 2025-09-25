@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "breads",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:honey_bottle"
+    },
+    {
+      "item": "alexis_food:half_bread"
+    },
+    {
+      "item": "alexis_food:half_bread"
+    }
+  ],
+  "result": {
+    "item": "alexis_food:bread_honey",
+    "count": 1
+  }
+}

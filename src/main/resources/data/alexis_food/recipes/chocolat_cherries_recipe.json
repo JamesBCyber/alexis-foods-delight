@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "alexis_food:cherries"
+    },
+    {
+      "item": "alexis_food:cherries"
+    },
+    {
+      "item": "alexis_food:chocolate_bar"
+    }
+  ],
+  "result": {
+    "item": "alexis_food:chocolat_cherries",
+    "count": 2
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "bowl_contnet",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "alexis_food:lemon_throwable"
+    },
+    {
+      "tag": "forge:bowl"
+    }
+  ],
+  "result": {
+    "item": "alexis_food:bowl_lemon",
+    "count": 1
+  }
+}

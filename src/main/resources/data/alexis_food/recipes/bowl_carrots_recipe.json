@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "forge:bowl"
+    },
+    {
+      "tag": "forge:carrot"
+    },
+    {
+      "tag": "forge:carrot"
+    },
+    {
+      "tag": "forge:carrot"
+    }
+  ],
+  "result": {
+    "item": "alexis_food:bowl_carrots",
+    "count": 1
+  }
+}

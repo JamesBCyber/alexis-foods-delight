@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "alexis_food:wood_cup"
+    },
+    {
+      "item": "minecraft:honey_bottle"
+    },
+    {
+      "item": "alexis_food:lemon"
+    },
+    {
+      "tag": "alexis_food:sqkn"
+    },
+    {
+      "item": "minecraft:potion"
+    }
+  ],
+  "result": {
+    "item": "alexis_food:oak_planks_cup_honey_lemon_tea",
+    "count": 1
+  }
+}

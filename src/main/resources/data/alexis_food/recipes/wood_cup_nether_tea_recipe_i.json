@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "infusion_w",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "alexis_food:oak_planks_cup_nether_tea_infusion_3d"
+    },
+    {
+      "item": "minecraft:potion"
+    }
+  ],
+  "result": {
+    "item": "alexis_food:oak_planks_cup_nether_tea",
+    "count": 1
+  }
+}

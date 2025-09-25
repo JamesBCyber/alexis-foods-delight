@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "alexis_food:bowl_shredded_wheat"
+    },
+    {
+      "item": "alexis_food:glass_bottle_milk"
+    }
+  ],
+  "result": {
+    "item": "alexis_food:bowl_shredded_wheat_milk",
+    "count": 1
+  }
+}

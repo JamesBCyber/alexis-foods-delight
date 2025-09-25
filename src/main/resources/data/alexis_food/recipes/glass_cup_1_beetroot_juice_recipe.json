@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "juices",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "alexis_food:glass_cup"
+    },
+    {
+      "item": "minecraft:beetroot"
+    },
+    {
+      "tag": "alexis_food:sqkn"
+    },
+    {
+      "item": "minecraft:beetroot"
+    }
+  ],
+  "result": {
+    "item": "alexis_food:glass_cup_1_beetroot_juice",
+    "count": 1
+  }
+}

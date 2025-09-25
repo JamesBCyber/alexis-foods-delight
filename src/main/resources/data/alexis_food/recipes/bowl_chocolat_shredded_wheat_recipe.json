@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "alexis_food:bowl_shredded_wheat"
+    },
+    {
+      "item": "alexis_food:chocolate_bar"
+    }
+  ],
+  "result": {
+    "item": "alexis_food:bowl_chocolat_shredded_wheat",
+    "count": 1
+  }
+}

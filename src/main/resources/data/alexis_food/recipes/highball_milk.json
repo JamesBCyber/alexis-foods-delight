@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "glass_contnet",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "alexis_food:glass_cup"
+    },
+    {
+      "item": "alexis_food:glass_bottle_milk"
+    }
+  ],
+  "result": {
+    "item": "alexis_food:glass_cup_1_milk",
+    "count": 1
+  }
+}

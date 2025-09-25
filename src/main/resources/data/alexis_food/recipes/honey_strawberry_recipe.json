@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "alexis_food:strawberry"
+    },
+    {
+      "item": "minecraft:honey_bottle"
+    },
+    {
+      "item": "alexis_food:strawberry"
+    }
+  ],
+  "result": {
+    "item": "alexis_food:honey_strawberry",
+    "count": 2
+  }
+}

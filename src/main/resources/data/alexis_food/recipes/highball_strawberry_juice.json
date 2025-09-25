@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "juices",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "alexis_food:glass_cup"
+    },
+    {
+      "item": "alexis_food:strawberry"
+    },
+    {
+      "item": "alexis_food:strawberry"
+    },
+    {
+      "tag": "alexis_food:sqkn"
+    }
+  ],
+  "result": {
+    "item": "alexis_food:highball_glass_strawberry",
+    "count": 1
+  }
+}

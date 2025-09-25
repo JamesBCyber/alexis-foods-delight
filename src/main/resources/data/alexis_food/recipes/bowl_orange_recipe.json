@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "bowl_contnet",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "alexis_food:orange"
+    },
+    {
+      "tag": "forge:bowl"
+    }
+  ],
+  "result": {
+    "item": "alexis_food:bowl_orange",
+    "count": 1
+  }
+}

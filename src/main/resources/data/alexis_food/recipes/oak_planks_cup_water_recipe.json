@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "cup",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "alexis_food:wood_cup"
+    },
+    {
+      "item": "minecraft:potion"
+    }
+  ],
+  "result": {
+    "item": "alexis_food:oak_planks_cup_water",
+    "count": 1
+  }
+}

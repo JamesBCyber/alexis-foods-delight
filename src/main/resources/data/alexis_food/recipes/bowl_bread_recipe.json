@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "bowl_contnet",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:bread"
+    },
+    {
+      "tag": "forge:bowl"
+    }
+  ],
+  "result": {
+    "item": "alexis_food:bowl_bread",
+    "count": 1
+  }
+}

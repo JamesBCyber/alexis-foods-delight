@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "bowl_contnet",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "alexis_food:boiled_egg"
+    },
+    {
+      "tag": "forge:bowl"
+    }
+  ],
+  "result": {
+    "item": "alexis_food:bowl_boiled_egg",
+    "count": 1
+  }
+}

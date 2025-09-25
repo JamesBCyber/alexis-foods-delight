@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aba",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:gold_nugget"
+    },
+    "b": {
+      "item": "alexis_food:cherries"
+    }
+  },
+  "result": {
+    "item": "alexis_food:golden_cherries",
+    "count": 1
+  }
+}

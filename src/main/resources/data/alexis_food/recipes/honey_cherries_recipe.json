@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:honey_bottle"
+    },
+    {
+      "item": "alexis_food:cherries"
+    },
+    {
+      "item": "alexis_food:cherries"
+    }
+  ],
+  "result": {
+    "item": "alexis_food:honey_cherries",
+    "count": 1
+  }
+}

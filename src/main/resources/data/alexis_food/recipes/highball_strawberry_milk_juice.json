@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "milk_juice",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "alexis_food:glass_cup_1_throwable"
+    },
+    {
+      "item": "alexis_food:strawberry"
+    },
+    {
+      "tag": "alexis_food:sqkn"
+    },
+    {
+      "item": "alexis_food:strawberry"
+    },
+    {
+      "item": "alexis_food:glass_bottle_milk"
+    }
+  ],
+  "result": {
+    "item": "alexis_food:highball_glas_strawberry_milk_juice",
+    "count": 1
+  }
+}

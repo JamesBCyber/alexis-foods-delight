@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "juices",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "alexis_food:glass_cup"
+    },
+    {
+      "tag": "forge:carrot"
+    },
+    {
+      "tag": "alexis_food:sqkn"
+    }
+  ],
+  "result": {
+    "item": "alexis_food:glass_cup_1_carrot_juice",
+    "count": 1
+  }
+}

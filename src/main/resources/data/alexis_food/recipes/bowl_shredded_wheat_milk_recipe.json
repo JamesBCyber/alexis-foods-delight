@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "forge:bowl"
+    },
+    {
+      "item": "minecraft:wheat"
+    },
+    {
+      "item": "alexis_food:oak_planks_cutting_board"
+    },
+    {
+      "item": "minecraft:wheat"
+    },
+    {
+      "item": "minecraft:wheat"
+    },
+    {
+      "tag": "alexis_food:knife"
+    }
+  ],
+  "result": {
+    "item": "alexis_food:bowl_shredded_wheat",
+    "count": 1
+  }
+}

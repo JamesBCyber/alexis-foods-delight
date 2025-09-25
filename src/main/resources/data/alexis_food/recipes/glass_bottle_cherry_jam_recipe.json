@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "jam",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "alexis_food:cherries"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "minecraft:glass_bottle"
+    },
+    {
+      "item": "alexis_food:cherries"
+    },
+    {
+      "tag": "alexis_food:sqkn"
+    },
+    {
+      "item": "alexis_food:cherries"
+    }
+  ],
+  "result": {
+    "item": "alexis_food:glass_bottle_cherry_jam",
+    "count": 1
+  }
+}

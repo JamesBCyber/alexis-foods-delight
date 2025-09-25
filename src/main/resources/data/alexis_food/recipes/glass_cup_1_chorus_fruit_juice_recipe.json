@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "juices",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "alexis_food:glass_cup"
+    },
+    {
+      "item": "minecraft:chorus_fruit"
+    },
+    {
+      "tag": "alexis_food:sqkn"
+    }
+  ],
+  "result": {
+    "item": "alexis_food:glass_cup_1_chorus_fruit_juice",
+    "count": 1
+  }
+}

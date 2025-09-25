@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "juices",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "alexis_food:glass_cup"
+    },
+    {
+      "item": "minecraft:honey_bottle"
+    },
+    {
+      "item": "alexis_food:glass_bottle_milk"
+    },
+    {
+      "item": "alexis_food:orange"
+    },
+    {
+      "item": "minecraft:egg"
+    },
+    {
+      "tag": "alexis_food:sqkn"
+    }
+  ],
+  "result": {
+    "item": "alexis_food:highball_glass_honey_egg_juice",
+    "count": 1
+  }
+}

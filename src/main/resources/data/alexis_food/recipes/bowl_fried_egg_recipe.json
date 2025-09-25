@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "forge:bowl"
+    },
+    {
+      "item": "alexis_food:fried_egg"
+    }
+  ],
+  "result": {
+    "item": "alexis_food:bowl_fried_egg",
+    "count": 1
+  }
+}

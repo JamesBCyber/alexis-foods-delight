@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "alexis_food:cherries"
+    },
+    {
+      "item": "alexis_food:cherries"
+    },
+    {
+      "item": "alexis_food:cherries"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "minecraft:egg"
+    },
+    {
+      "tag": "alexis_food:knife"
+    },
+    {
+      "item": "alexis_food:cherries"
+    }
+  ],
+  "result": {
+    "item": "alexis_food:cherry_pie",
+    "count": 1
+  }
+}

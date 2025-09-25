@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "juices",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "alexis_food:glass_cup"
+    },
+    {
+      "item": "minecraft:sweet_berries"
+    },
+    {
+      "tag": "alexis_food:sqkn"
+    },
+    {
+      "item": "minecraft:sweet_berries"
+    }
+  ],
+  "result": {
+    "item": "alexis_food:glass_cup_1_sweet_berries_juice",
+    "count": 1
+  }
+}
